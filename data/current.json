@@ -2,13 +2,13 @@
   "month": "2026-11",
   "status": "provisional",
   "since": "2026-11-01T00:00:00+09:00",
-  "cutoff": "2026-11-28T21:00:21+09:00",
+  "cutoff": "2026-11-29T06:00:21+09:00",
   "files": 57,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Elastic",
-      "score": 70.3006,
+      "score": 71.0506,
       "count": 8,
       "active": 0,
       "closed": 3,
@@ -17,16 +17,16 @@
     },
     {
       "name": "MaxSecure",
-      "score": 59.5008,
+      "score": 59.5391,
       "count": 4,
       "active": 0,
-      "closed": 2,
-      "uncertain": 2,
+      "closed": 3,
+      "uncertain": 1,
       "retired": 0
     },
     {
       "name": "DeepInstinct",
-      "score": 56.8766,
+      "score": 57.6266,
       "count": 5,
       "active": 2,
       "closed": 2,
@@ -35,7 +35,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 27.8752,
+      "score": 28.2502,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -44,7 +44,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 27.8752,
+      "score": 28.2502,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "ClamAV",
-      "score": 26.8432,
+      "score": 27.2182,
       "count": 4,
       "active": 0,
       "closed": 0,
@@ -62,11 +62,11 @@
     },
     {
       "name": "Kingsoft",
-      "score": 25.9821,
+      "score": 26.3571,
       "count": 11,
-      "active": 1,
+      "active": 0,
       "closed": 10,
-      "uncertain": 0,
+      "uncertain": 1,
       "retired": 0
     },
     {
@@ -119,13 +119,6 @@
       "engine": "SentinelOne",
       "result": "Static AI - Suspicious Archive",
       "since": "2026-10-30T12:02:36+09:00",
-      "uncertain": false
-    },
-    {
-      "file_id": "F-5393a814",
-      "engine": "Kingsoft",
-      "result": "malware.kb.a.999",
-      "since": "2026-11-09T03:00:53+09:00",
       "uncertain": false
     },
     {
