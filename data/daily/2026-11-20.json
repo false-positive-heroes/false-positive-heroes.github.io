@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-20",
+  "cutoff": "2026-11-21T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-11-20T03:00:04+09:00",
+      "type": "retired",
+      "file_id": "F-fdae5c70",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert"
+    },
+    {
+      "time": "2026-11-20T12:00:21+09:00",
+      "type": "detected",
+      "file_id": "F-866d0293",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert"
+    },
+    {
+      "time": "2026-11-20T18:00:38+09:00",
+      "type": "retired",
+      "file_id": "F-25ae01ce",
+      "engine": "ClamAV",
+      "result": "Win.Trojan.DirtJumper-2"
+    },
+    {
+      "time": "2026-11-20T21:00:21+09:00",
+      "type": "released",
+      "file_id": "F-bc89365f",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS"
+    }
+  ],
+  "ongoing": 10
+}
