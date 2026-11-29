@@ -2,22 +2,22 @@
   "month": "2026-11",
   "status": "provisional",
   "since": "2026-11-01T00:00:00+09:00",
-  "cutoff": "2026-11-29T06:00:21+09:00",
+  "cutoff": "2026-11-29T09:00:23+09:00",
   "files": 57,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Elastic",
-      "score": 71.0506,
+      "score": 71.3006,
       "count": 8,
-      "active": 0,
+      "active": 1,
       "closed": 3,
-      "uncertain": 2,
+      "uncertain": 1,
       "retired": 3
     },
     {
       "name": "MaxSecure",
-      "score": 59.5391,
+      "score": 59.6641,
       "count": 4,
       "active": 0,
       "closed": 3,
@@ -26,7 +26,7 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 57.6266,
+      "score": 57.8766,
       "count": 5,
       "active": 2,
       "closed": 2,
@@ -35,7 +35,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 28.2502,
+      "score": 28.3753,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -44,7 +44,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 28.2502,
+      "score": 28.3753,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "ClamAV",
-      "score": 27.2182,
+      "score": 27.3433,
       "count": 4,
       "active": 0,
       "closed": 0,
@@ -62,11 +62,11 @@
     },
     {
       "name": "Kingsoft",
-      "score": 26.3571,
+      "score": 26.4822,
       "count": 11,
-      "active": 0,
+      "active": 1,
       "closed": 10,
-      "uncertain": 1,
+      "uncertain": 0,
       "retired": 0
     },
     {
@@ -119,6 +119,20 @@
       "engine": "SentinelOne",
       "result": "Static AI - Suspicious Archive",
       "since": "2026-10-30T12:02:36+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-5393a814",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.999",
+      "since": "2026-11-09T03:00:53+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-866d0293",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert",
+      "since": "2026-11-20T12:00:21+09:00",
       "uncertain": false
     },
     {
