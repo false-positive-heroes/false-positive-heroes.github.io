@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-22",
+  "cutoff": "2026-11-23T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-11-22T00:23:05+09:00",
+      "type": "uncertain",
+      "file_id": "F-6e8b6a68",
+      "engine": "ClamAV",
+      "result": "Win.Trojan.DirtJumper-2"
+    },
+    {
+      "time": "2026-11-22T12:01:04+09:00",
+      "type": "detected",
+      "file_id": "F-e80c94b9",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml"
+    }
+  ],
+  "ongoing": 12
+}
