@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-23",
+  "cutoff": "2026-11-24T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-11-23T00:03:32+09:00",
+      "type": "detected",
+      "file_id": "F-249912e2",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS"
+    },
+    {
+      "time": "2026-11-23T00:17:42+09:00",
+      "type": "detected",
+      "file_id": "F-9ba48774",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.778"
+    },
+    {
+      "time": "2026-11-23T00:17:42+09:00",
+      "type": "detected",
+      "file_id": "F-9ba48774",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%"
+    },
+    {
+      "time": "2026-11-23T00:24:14+09:00",
+      "type": "released",
+      "file_id": "F-e80c94b9",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml"
+    },
+    {
+      "time": "2026-11-23T03:00:19+09:00",
+      "type": "released",
+      "file_id": "F-9ba48774",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.778"
+    },
+    {
+      "time": "2026-11-23T03:00:19+09:00",
+      "type": "released",
+      "file_id": "F-9ba48774",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%"
+    }
+  ],
+  "ongoing": 12
+}
