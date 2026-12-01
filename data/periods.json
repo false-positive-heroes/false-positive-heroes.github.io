@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T01:53:35+09:00",
+  "generated": "2026-12-01T16:42:59+09:00",
   "since": "2026-10-04T19:42:02+09:00",
-  "cutoff": "2026-12-01T00:21:58+09:00",
+  "cutoff": "2026-12-01T12:17:46+09:00",
   "scanned_through": "2026-11-24T12:00:20+09:00",
   "files": 57,
   "periods": [
@@ -181,9 +181,9 @@
       "first": true,
       "detected": "2026-10-30T12:02:36+09:00",
       "detected_total": 68,
-      "last": "2026-11-30T06:00:39+09:00",
-      "released": "2026-11-30T09:00:39+09:00",
-      "released_total": 42,
+      "last": "2026-12-01T06:00:21+09:00",
+      "released": "2026-12-01T09:00:22+09:00",
+      "released_total": 37,
       "confirmed": null,
       "retired": null
     },
@@ -233,7 +233,7 @@
       "first": true,
       "detected": "2026-10-30T12:02:36+09:00",
       "detected_total": 68,
-      "last": "2026-12-01T00:21:58+09:00",
+      "last": "2026-12-01T09:00:22+09:00",
       "released": null,
       "released_total": null,
       "confirmed": null,
@@ -376,7 +376,7 @@
       "first": false,
       "detected": "2026-11-09T03:00:53+09:00",
       "detected_total": 68,
-      "last": "2026-12-01T00:21:58+09:00",
+      "last": "2026-12-01T09:00:22+09:00",
       "released": null,
       "released_total": null,
       "confirmed": null,
@@ -1026,7 +1026,7 @@
       "first": true,
       "detected": "2026-11-20T12:00:21+09:00",
       "detected_total": 67,
-      "last": "2026-12-01T00:21:42+09:00",
+      "last": "2026-12-01T12:17:46+09:00",
       "released": null,
       "released_total": null,
       "confirmed": null,
@@ -1148,6 +1148,19 @@
       "released_total": 66,
       "confirmed": null,
       "retired": "2026-11-19T00:16:08+09:00"
+    },
+    {
+      "file_id": "F-7899faba",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml",
+      "first": true,
+      "detected": "2026-12-01T12:00:23+09:00",
+      "detected_total": 66,
+      "last": "2026-12-01T12:00:23+09:00",
+      "released": null,
+      "released_total": null,
+      "confirmed": null,
+      "retired": null
     }
   ]
 }
