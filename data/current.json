@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-04T12:04:53+09:00",
-  "files": 57,
+  "cutoff": "2026-12-05T03:00:40+09:00",
+  "files": 59,
   "methodVersion": 2,
   "engines": [
     {
       "name": "DeepInstinct",
-      "score": 7.0068,
+      "score": 8.2509,
       "count": 2,
       "active": 2,
       "closed": 0,
@@ -17,7 +17,7 @@
     },
     {
       "name": "Elastic",
-      "score": 6.3155,
+      "score": 7.5596,
       "count": 4,
       "active": 1,
       "closed": 0,
@@ -26,7 +26,7 @@
     },
     {
       "name": "Kingsoft",
-      "score": 3.5034,
+      "score": 4.1255,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -35,7 +35,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 3.5034,
+      "score": 4.1255,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -44,16 +44,16 @@
     },
     {
       "name": "SentinelOne",
-      "score": 3.5034,
+      "score": 4.1255,
       "count": 1,
-      "active": 0,
+      "active": 1,
       "closed": 0,
-      "uncertain": 1,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "TrellixENS",
-      "score": 3.5034,
+      "score": 4.1255,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -84,6 +84,13 @@
       "file_id": "F-5393a814",
       "engine": "DeepInstinct",
       "result": "MALICIOUS",
+      "since": "2026-10-30T12:02:36+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-5393a814",
+      "engine": "SentinelOne",
+      "result": "Static AI - Suspicious Archive",
       "since": "2026-10-30T12:02:36+09:00",
       "uncertain": false
     },
