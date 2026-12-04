@@ -2,40 +2,31 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-03T21:00:06+09:00",
+  "cutoff": "2026-12-04T12:04:53+09:00",
   "files": 57,
   "methodVersion": 2,
   "engines": [
     {
       "name": "DeepInstinct",
-      "score": 5.7501,
+      "score": 7.0068,
       "count": 2,
-      "active": 0,
+      "active": 2,
       "closed": 0,
-      "uncertain": 2,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "Elastic",
-      "score": 5.3869,
-      "count": 2,
-      "active": 0,
+      "score": 6.3155,
+      "count": 4,
+      "active": 1,
       "closed": 0,
       "uncertain": 1,
-      "retired": 1
-    },
-    {
-      "name": "ClamAV",
-      "score": 2.8751,
-      "count": 1,
-      "active": 0,
-      "closed": 0,
-      "uncertain": 1,
-      "retired": 0
+      "retired": 2
     },
     {
       "name": "Kingsoft",
-      "score": 2.8751,
+      "score": 3.5034,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -44,7 +35,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 2.8751,
+      "score": 3.5034,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,16 +44,16 @@
     },
     {
       "name": "SentinelOne",
-      "score": 2.8751,
+      "score": 3.5034,
       "count": 1,
-      "active": 1,
+      "active": 0,
       "closed": 0,
-      "uncertain": 0,
+      "uncertain": 1,
       "retired": 0
     },
     {
       "name": "TrellixENS",
-      "score": 2.8751,
+      "score": 3.5034,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -91,8 +82,8 @@
   "ongoing": [
     {
       "file_id": "F-5393a814",
-      "engine": "SentinelOne",
-      "result": "Static AI - Suspicious Archive",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS",
       "since": "2026-10-30T12:02:36+09:00",
       "uncertain": false
     },
@@ -101,6 +92,20 @@
       "engine": "Kingsoft",
       "result": "malware.kb.a.999",
       "since": "2026-11-09T03:00:53+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-bc89365f",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS",
+      "since": "2026-11-21T00:17:47+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-87f7450b",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert",
+      "since": "2026-12-04T10:46:19+09:00",
       "uncertain": false
     }
   ]
