@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "cutoff": "2026-11-29T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-11-28T12:55:30+09:00",
+      "type": "released",
+      "file_id": "F-19ce23fa",
+      "engine": "MaxSecure",
+      "result": "Trojan.Malware.300983.susgen"
+    }
+  ],
+  "ongoing": 9
+}
