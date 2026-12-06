@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "cutoff": "2026-11-30T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-11-29T12:16:07+09:00",
+      "type": "retired",
+      "file_id": "F-6e8b6a68",
+      "engine": "ClamAV",
+      "result": "Win.Trojan.DirtJumper-2"
+    }
+  ],
+  "ongoing": 8
+}
