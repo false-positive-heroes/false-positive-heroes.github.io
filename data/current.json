@@ -2,31 +2,31 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-07T06:00:21+09:00",
+  "cutoff": "2026-12-08T00:02:06+09:00",
   "files": 59,
   "methodVersion": 2,
   "engines": [
     {
       "name": "DeepInstinct",
-      "score": 12.5005,
+      "score": 14.0029,
       "count": 2,
-      "active": 0,
+      "active": 2,
       "closed": 0,
-      "uncertain": 2,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "Elastic",
-      "score": 11.8092,
-      "count": 4,
+      "score": 12.9698,
+      "count": 5,
       "active": 1,
       "closed": 0,
       "uncertain": 1,
-      "retired": 2
+      "retired": 3
     },
     {
       "name": "Kingsoft",
-      "score": 6.2502,
+      "score": 7.0015,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -35,7 +35,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 6.2502,
+      "score": 7.0015,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -44,7 +44,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 6.2502,
+      "score": 7.0015,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -53,11 +53,20 @@
     },
     {
       "name": "TrellixENS",
-      "score": 6.2502,
+      "score": 7.0015,
       "count": 1,
       "active": 0,
       "closed": 0,
       "uncertain": 1,
+      "retired": 0
+    },
+    {
+      "name": "Microsoft",
+      "score": 0.3472,
+      "count": 2,
+      "active": 1,
+      "closed": 1,
+      "uncertain": 0,
       "retired": 0
     },
     {
@@ -68,18 +77,16 @@
       "closed": 1,
       "uncertain": 0,
       "retired": 0
-    },
-    {
-      "name": "Microsoft",
-      "score": 0.0839,
-      "count": 1,
-      "active": 0,
-      "closed": 1,
-      "uncertain": 0,
-      "retired": 0
     }
   ],
   "ongoing": [
+    {
+      "file_id": "F-5393a814",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS",
+      "since": "2026-10-30T12:02:36+09:00",
+      "uncertain": false
+    },
     {
       "file_id": "F-5393a814",
       "engine": "SentinelOne",
@@ -95,10 +102,24 @@
       "uncertain": false
     },
     {
-      "file_id": "F-87f7450b",
+      "file_id": "F-bc89365f",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS",
+      "since": "2026-11-21T00:17:47+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-8c4ba8fd",
       "engine": "Elastic",
       "result": "Windows.Rootkit.WinDivert",
-      "since": "2026-12-04T10:46:19+09:00",
+      "since": "2026-12-07T17:12:13+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-30c85bea",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml",
+      "since": "2026-12-07T17:42:52+09:00",
       "uncertain": false
     }
   ]
