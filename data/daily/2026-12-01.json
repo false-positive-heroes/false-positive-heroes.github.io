@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "cutoff": "2026-12-02T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-01T12:00:23+09:00",
+      "type": "detected",
+      "file_id": "F-7899faba",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml"
+    },
+    {
+      "time": "2026-12-01T14:01:10+09:00",
+      "type": "released",
+      "file_id": "F-7899faba",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml"
+    }
+  ],
+  "ongoing": 8
+}
