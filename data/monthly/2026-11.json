@@ -1,0 +1,110 @@
+{
+  "month": "2026-11",
+  "status": "final",
+  "since": "2026-11-01T00:00:00+09:00",
+  "cutoff": "2026-12-01T00:00:00+09:00",
+  "files": 59,
+  "methodVersion": 2,
+  "engines": [
+    {
+      "name": "Elastic",
+      "score": 74.5501,
+      "count": 8,
+      "active": 1,
+      "closed": 3,
+      "uncertain": 1,
+      "retired": 3
+    },
+    {
+      "name": "MaxSecure",
+      "score": 61.2888,
+      "count": 4,
+      "active": 0,
+      "closed": 3,
+      "uncertain": 1,
+      "retired": 0
+    },
+    {
+      "name": "DeepInstinct",
+      "score": 61.1261,
+      "count": 5,
+      "active": 2,
+      "closed": 2,
+      "uncertain": 0,
+      "retired": 1
+    },
+    {
+      "name": "SentinelOne",
+      "score": 30,
+      "count": 1,
+      "active": 1,
+      "closed": 0,
+      "uncertain": 0,
+      "retired": 0
+    },
+    {
+      "name": "TrellixENS",
+      "score": 30,
+      "count": 1,
+      "active": 0,
+      "closed": 0,
+      "uncertain": 1,
+      "retired": 0
+    },
+    {
+      "name": "Kingsoft",
+      "score": 28.1069,
+      "count": 11,
+      "active": 1,
+      "closed": 10,
+      "uncertain": 0,
+      "retired": 0
+    },
+    {
+      "name": "ClamAV",
+      "score": 27.4792,
+      "count": 4,
+      "active": 0,
+      "closed": 0,
+      "uncertain": 0,
+      "retired": 4
+    },
+    {
+      "name": "Antiy-AVL",
+      "score": 17.5078,
+      "count": 1,
+      "active": 0,
+      "closed": 1,
+      "uncertain": 0,
+      "retired": 0
+    },
+    {
+      "name": "Microsoft",
+      "score": 5.8252,
+      "count": 3,
+      "active": 0,
+      "closed": 2,
+      "uncertain": 0,
+      "retired": 1
+    },
+    {
+      "name": "Malwarebytes",
+      "score": 3.1473,
+      "count": 3,
+      "active": 0,
+      "closed": 3,
+      "uncertain": 0,
+      "retired": 0
+    },
+    {
+      "name": "VirIT",
+      "score": 1.0109,
+      "count": 1,
+      "active": 0,
+      "closed": 0,
+      "uncertain": 0,
+      "retired": 1
+    }
+  ],
+  "corrections": []
+}
