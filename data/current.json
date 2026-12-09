@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-09T06:00:23+09:00",
+  "cutoff": "2026-12-09T10:12:54+09:00",
   "files": 59,
   "methodVersion": 2,
   "engines": [
     {
       "name": "DeepInstinct",
-      "score": 16.5005,
+      "score": 16.8513,
       "count": 2,
       "active": 1,
       "closed": 0,
@@ -17,7 +17,7 @@
     },
     {
       "name": "Elastic",
-      "score": 15.4675,
+      "score": 15.8182,
       "count": 5,
       "active": 1,
       "closed": 0,
@@ -26,7 +26,7 @@
     },
     {
       "name": "Kingsoft",
-      "score": 9.2528,
+      "score": 9.4282,
       "count": 2,
       "active": 1,
       "closed": 1,
@@ -35,7 +35,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 8.2503,
+      "score": 8.4256,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -44,7 +44,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 8.2503,
+      "score": 8.4256,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 8.2503,
+      "score": 8.4256,
       "count": 1,
       "active": 0,
       "closed": 0,
