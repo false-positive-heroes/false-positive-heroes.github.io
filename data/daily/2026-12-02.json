@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "cutoff": "2026-12-03T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-02T00:14:43+09:00",
+      "type": "detected",
+      "file_id": "F-9511d5f2",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%"
+    },
+    {
+      "time": "2026-12-02T03:00:06+09:00",
+      "type": "released",
+      "file_id": "F-9511d5f2",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%"
+    }
+  ],
+  "ongoing": 8
+}
