@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-03",
+  "cutoff": "2026-12-04T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-03T12:17:00+09:00",
+      "type": "retired",
+      "file_id": "F-866d0293",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert"
+    }
+  ],
+  "ongoing": 7
+}
