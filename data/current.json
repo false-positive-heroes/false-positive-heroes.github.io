@@ -2,22 +2,22 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-11T03:00:06+09:00",
+  "cutoff": "2026-12-11T10:06:12+09:00",
   "files": 59,
   "methodVersion": 2,
   "engines": [
     {
       "name": "DeepInstinct",
-      "score": 20.2501,
+      "score": 20.8419,
       "count": 2,
-      "active": 1,
+      "active": 2,
       "closed": 0,
-      "uncertain": 1,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "Elastic",
-      "score": 18.3423,
+      "score": 18.6382,
       "count": 5,
       "active": 0,
       "closed": 1,
@@ -26,16 +26,16 @@
     },
     {
       "name": "Kingsoft",
-      "score": 11.1276,
+      "score": 11.4235,
       "count": 2,
-      "active": 1,
+      "active": 0,
       "closed": 1,
-      "uncertain": 0,
+      "uncertain": 1,
       "retired": 0
     },
     {
       "name": "MaxSecure",
-      "score": 10.1251,
+      "score": 10.421,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -44,7 +44,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 10.1251,
+      "score": 10.421,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -53,11 +53,20 @@
     },
     {
       "name": "TrellixENS",
-      "score": 10.1251,
+      "score": 10.421,
       "count": 1,
       "active": 0,
       "closed": 0,
       "uncertain": 1,
+      "retired": 0
+    },
+    {
+      "name": "Tamiza",
+      "score": 1.2957,
+      "count": 1,
+      "active": 1,
+      "closed": 0,
+      "uncertain": 0,
       "retired": 0
     },
     {
@@ -66,15 +75,6 @@
       "count": 2,
       "active": 0,
       "closed": 2,
-      "uncertain": 0,
-      "retired": 0
-    },
-    {
-      "name": "Tamiza",
-      "score": 0.9998,
-      "count": 1,
-      "active": 1,
-      "closed": 0,
       "uncertain": 0,
       "retired": 0
     },
@@ -104,10 +104,10 @@
       "uncertain": false
     },
     {
-      "file_id": "F-5393a814",
-      "engine": "Kingsoft",
-      "result": "malware.kb.a.999",
-      "since": "2026-11-09T03:00:53+09:00",
+      "file_id": "F-bc89365f",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS",
+      "since": "2026-11-21T00:17:47+09:00",
       "uncertain": false
     },
     {
