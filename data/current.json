@@ -2,22 +2,22 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-11T10:06:12+09:00",
+  "cutoff": "2026-12-12T15:00:38+09:00",
   "files": 59,
   "methodVersion": 2,
   "engines": [
     {
       "name": "DeepInstinct",
-      "score": 20.8419,
+      "score": 23.2509,
       "count": 2,
-      "active": 2,
+      "active": 1,
       "closed": 0,
-      "uncertain": 0,
+      "uncertain": 1,
       "retired": 0
     },
     {
       "name": "Elastic",
-      "score": 18.6382,
+      "score": 19.8426,
       "count": 5,
       "active": 0,
       "closed": 1,
@@ -26,16 +26,16 @@
     },
     {
       "name": "Kingsoft",
-      "score": 11.4235,
+      "score": 12.628,
       "count": 2,
-      "active": 0,
+      "active": 1,
       "closed": 1,
-      "uncertain": 1,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "MaxSecure",
-      "score": 10.421,
+      "score": 11.6254,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -44,7 +44,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 10.421,
+      "score": 11.6254,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -53,18 +53,18 @@
     },
     {
       "name": "TrellixENS",
-      "score": 10.421,
+      "score": 11.6254,
       "count": 1,
-      "active": 0,
+      "active": 1,
       "closed": 0,
-      "uncertain": 1,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "Tamiza",
-      "score": 1.2957,
-      "count": 1,
-      "active": 1,
+      "score": 6.4539,
+      "count": 5,
+      "active": 5,
       "closed": 0,
       "uncertain": 0,
       "retired": 0
@@ -90,6 +90,13 @@
   ],
   "ongoing": [
     {
+      "file_id": "F-b01b5f51",
+      "engine": "TrellixENS",
+      "result": "GenericRXWU-GS!E2A4CEFDEC99",
+      "since": "2026-10-30T12:00:21+09:00",
+      "uncertain": false
+    },
+    {
       "file_id": "F-5393a814",
       "engine": "DeepInstinct",
       "result": "MALICIOUS",
@@ -104,10 +111,10 @@
       "uncertain": false
     },
     {
-      "file_id": "F-bc89365f",
-      "engine": "DeepInstinct",
-      "result": "MALICIOUS",
-      "since": "2026-11-21T00:17:47+09:00",
+      "file_id": "F-5393a814",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.999",
+      "since": "2026-11-09T03:00:53+09:00",
       "uncertain": false
     },
     {
@@ -115,6 +122,34 @@
       "engine": "Tamiza",
       "result": "Downloader:Win32/Pelfpoi.D",
       "since": "2026-12-10T03:00:21+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-b4c1e172",
+      "engine": "Tamiza",
+      "result": "Stealer:Win64/CryptBot.F",
+      "since": "2026-12-11T12:11:27+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-cc7a4703",
+      "engine": "Tamiza",
+      "result": "Stealer:Win64/CryptBot.F",
+      "since": "2026-12-11T12:11:59+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-b01b5f51",
+      "engine": "Tamiza",
+      "result": "ML:Win32/Generic.T5",
+      "since": "2026-12-11T12:18:02+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-f1d33156",
+      "engine": "Tamiza",
+      "result": "ML:Win32/Generic.T5",
+      "since": "2026-12-12T00:27:46+09:00",
       "uncertain": false
     }
   ]
