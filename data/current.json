@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-12T15:00:38+09:00",
+  "cutoff": "2026-12-13T09:01:12+09:00",
   "files": 59,
   "methodVersion": 2,
   "engines": [
     {
       "name": "DeepInstinct",
-      "score": 23.2509,
+      "score": 24.7517,
       "count": 2,
       "active": 1,
       "closed": 0,
@@ -17,7 +17,7 @@
     },
     {
       "name": "Elastic",
-      "score": 19.8426,
+      "score": 20.593,
       "count": 5,
       "active": 0,
       "closed": 1,
@@ -26,7 +26,7 @@
     },
     {
       "name": "Kingsoft",
-      "score": 12.628,
+      "score": 13.3784,
       "count": 2,
       "active": 1,
       "closed": 1,
@@ -35,7 +35,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 11.6254,
+      "score": 12.3758,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -44,7 +44,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 11.6254,
+      "score": 12.3758,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 11.6254,
+      "score": 12.3758,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,11 +62,11 @@
     },
     {
       "name": "Tamiza",
-      "score": 6.4539,
+      "score": 10.2057,
       "count": 5,
-      "active": 5,
-      "closed": 0,
-      "uncertain": 0,
+      "active": 3,
+      "closed": 1,
+      "uncertain": 1,
       "retired": 0
     },
     {
@@ -136,20 +136,6 @@
       "engine": "Tamiza",
       "result": "Stealer:Win64/CryptBot.F",
       "since": "2026-12-11T12:11:59+09:00",
-      "uncertain": false
-    },
-    {
-      "file_id": "F-b01b5f51",
-      "engine": "Tamiza",
-      "result": "ML:Win32/Generic.T5",
-      "since": "2026-12-11T12:18:02+09:00",
-      "uncertain": false
-    },
-    {
-      "file_id": "F-f1d33156",
-      "engine": "Tamiza",
-      "result": "ML:Win32/Generic.T5",
-      "since": "2026-12-12T00:27:46+09:00",
       "uncertain": false
     }
   ]
