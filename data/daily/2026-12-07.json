@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-07",
+  "cutoff": "2026-12-08T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-07T09:00:04+09:00",
+      "type": "retired",
+      "file_id": "F-87f7450b",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert"
+    },
+    {
+      "time": "2026-12-07T17:12:13+09:00",
+      "type": "detected",
+      "file_id": "F-8c4ba8fd",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert"
+    },
+    {
+      "time": "2026-12-07T17:42:52+09:00",
+      "type": "detected",
+      "file_id": "F-30c85bea",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml"
+    }
+  ],
+  "ongoing": 9
+}

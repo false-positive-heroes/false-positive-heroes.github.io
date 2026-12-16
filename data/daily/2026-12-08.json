@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-08",
+  "cutoff": "2026-12-09T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-08T00:17:45+09:00",
+      "type": "detected",
+      "file_id": "F-9ba48774",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.778"
+    },
+    {
+      "time": "2026-12-08T00:17:45+09:00",
+      "type": "detected",
+      "file_id": "F-9ba48774",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%"
+    },
+    {
+      "time": "2026-12-08T03:00:23+09:00",
+      "type": "released",
+      "file_id": "F-30c85bea",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml"
+    }
+  ],
+  "ongoing": 10
+}
