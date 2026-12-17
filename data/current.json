@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-17T12:00:59+09:00",
+  "cutoff": "2026-12-18T03:01:12+09:00",
   "files": 61,
   "methodVersion": 2,
   "engines": [
     {
       "name": "DeepInstinct",
-      "score": 33.0014,
+      "score": 34.2517,
       "count": 2,
       "active": 1,
       "closed": 0,
@@ -17,16 +17,16 @@
     },
     {
       "name": "Tamiza",
-      "score": 26.7051,
-      "count": 5,
-      "active": 3,
+      "score": 30.3203,
+      "count": 6,
+      "active": 4,
       "closed": 1,
       "uncertain": 1,
       "retired": 0
     },
     {
       "name": "Elastic",
-      "score": 24.7179,
+      "score": 25.343,
       "count": 5,
       "active": 0,
       "closed": 1,
@@ -35,7 +35,7 @@
     },
     {
       "name": "Kingsoft",
-      "score": 17.5033,
+      "score": 18.1284,
       "count": 2,
       "active": 1,
       "closed": 1,
@@ -44,7 +44,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 16.5007,
+      "score": 17.1258,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 16.5007,
+      "score": 17.1258,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 16.5007,
+      "score": 17.1258,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -71,10 +71,10 @@
     },
     {
       "name": "Malwarebytes",
-      "score": 1.383,
-      "count": 3,
+      "score": 3.6102,
+      "count": 5,
       "active": 0,
-      "closed": 3,
+      "closed": 5,
       "uncertain": 0,
       "retired": 0
     },
@@ -129,6 +129,13 @@
       "engine": "Tamiza",
       "result": "Stealer:Win64/CryptBot.F",
       "since": "2026-12-11T12:11:59+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-9511d5f2",
+      "engine": "Tamiza",
+      "result": "ML:Win32/Generic.T5",
+      "since": "2026-12-17T00:16:07+09:00",
       "uncertain": false
     }
   ]
