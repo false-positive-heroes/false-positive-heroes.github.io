@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "cutoff": "2026-12-11T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-10T00:12:32+09:00",
+      "type": "detected",
+      "file_id": "F-dc662c7a",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml"
+    },
+    {
+      "time": "2026-12-10T03:00:21+09:00",
+      "type": "detected",
+      "file_id": "F-5393a814",
+      "engine": "Tamiza",
+      "result": "Downloader:Win32/Pelfpoi.D"
+    },
+    {
+      "time": "2026-12-10T06:00:22+09:00",
+      "type": "released",
+      "file_id": "F-5393a814",
+      "engine": "Elastic",
+      "result": "malicious (high confidence)"
+    },
+    {
+      "time": "2026-12-10T12:11:30+09:00",
+      "type": "released",
+      "file_id": "F-dc662c7a",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml"
+    }
+  ],
+  "ongoing": 8
+}

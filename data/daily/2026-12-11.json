@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "cutoff": "2026-12-12T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-11T12:11:27+09:00",
+      "type": "detected",
+      "file_id": "F-b4c1e172",
+      "engine": "Tamiza",
+      "result": "Stealer:Win64/CryptBot.F"
+    },
+    {
+      "time": "2026-12-11T12:11:59+09:00",
+      "type": "detected",
+      "file_id": "F-cc7a4703",
+      "engine": "Tamiza",
+      "result": "Stealer:Win64/CryptBot.F"
+    },
+    {
+      "time": "2026-12-11T12:18:02+09:00",
+      "type": "detected",
+      "file_id": "F-b01b5f51",
+      "engine": "Tamiza",
+      "result": "ML:Win32/Generic.T5"
+    },
+    {
+      "time": "2026-12-11T21:00:06+09:00",
+      "type": "uncertain",
+      "file_id": "F-bc89365f",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS"
+    }
+  ],
+  "ongoing": 11
+}
