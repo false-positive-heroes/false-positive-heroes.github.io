@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-13",
+  "cutoff": "2026-12-14T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-13T09:00:06+09:00",
+      "type": "uncertain",
+      "file_id": "F-f1d33156",
+      "engine": "Tamiza",
+      "result": "ML:Win32/Generic.T5"
+    },
+    {
+      "time": "2026-12-13T09:00:56+09:00",
+      "type": "released",
+      "file_id": "F-b01b5f51",
+      "engine": "Tamiza",
+      "result": "ML:Win32/Generic.T5"
+    }
+  ],
+  "ongoing": 11
+}
