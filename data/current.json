@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-21T15:00:22+09:00",
+  "cutoff": "2026-12-22T06:00:07+09:00",
   "files": 61,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 47.8174,
+      "score": 50.9415,
       "count": 6,
       "active": 4,
       "closed": 1,
@@ -17,7 +17,7 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 41.2505,
+      "score": 42.5002,
       "count": 2,
       "active": 0,
       "closed": 0,
@@ -26,16 +26,16 @@
     },
     {
       "name": "Elastic",
-      "score": 30.4497,
-      "count": 6,
-      "active": 1,
+      "score": 31.3217,
+      "count": 7,
+      "active": 2,
       "closed": 1,
       "uncertain": 0,
       "retired": 4
     },
     {
       "name": "Kingsoft",
-      "score": 21.6278,
+      "score": 22.2527,
       "count": 2,
       "active": 1,
       "closed": 1,
@@ -44,7 +44,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 20.6253,
+      "score": 21.2501,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 20.6253,
+      "score": 21.2501,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 20.6253,
+      "score": 21.2501,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -104,13 +104,6 @@
       "uncertain": false
     },
     {
-      "file_id": "F-8c4ba8fd",
-      "engine": "Elastic",
-      "result": "Windows.Rootkit.WinDivert",
-      "since": "2026-12-07T17:12:13+09:00",
-      "uncertain": false
-    },
-    {
       "file_id": "F-5393a814",
       "engine": "Tamiza",
       "result": "Downloader:Win32/Pelfpoi.D",
@@ -143,6 +136,13 @@
       "engine": "Elastic",
       "result": "malicious (moderate confidence)",
       "since": "2026-12-20T00:25:51+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-c8f2860d",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert",
+      "since": "2026-12-22T00:04:13+09:00",
       "uncertain": false
     }
   ]
