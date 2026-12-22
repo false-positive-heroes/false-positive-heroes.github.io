@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-22T06:00:07+09:00",
+  "cutoff": "2026-12-22T15:01:13+09:00",
   "files": 61,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 50.9415,
+      "score": 52.8204,
       "count": 6,
       "active": 4,
       "closed": 1,
@@ -17,16 +17,16 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 42.5002,
+      "score": 43.2517,
       "count": 2,
-      "active": 0,
+      "active": 2,
       "closed": 0,
-      "uncertain": 2,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "Elastic",
-      "score": 31.3217,
+      "score": 32.0733,
       "count": 7,
       "active": 2,
       "closed": 1,
@@ -35,7 +35,7 @@
     },
     {
       "name": "Kingsoft",
-      "score": 22.2527,
+      "score": 22.6284,
       "count": 2,
       "active": 1,
       "closed": 1,
@@ -44,7 +44,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 21.2501,
+      "score": 21.6258,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 21.2501,
+      "score": 21.6258,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 21.2501,
+      "score": 21.6258,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -91,6 +91,13 @@
   "ongoing": [
     {
       "file_id": "F-5393a814",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS",
+      "since": "2026-10-30T12:02:36+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-5393a814",
       "engine": "SentinelOne",
       "result": "Static AI - Suspicious Archive",
       "since": "2026-10-30T12:02:36+09:00",
@@ -101,6 +108,13 @@
       "engine": "Kingsoft",
       "result": "malware.kb.a.999",
       "since": "2026-11-09T03:00:53+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-bc89365f",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS",
+      "since": "2026-11-21T00:17:47+09:00",
       "uncertain": false
     },
     {
