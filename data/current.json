@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-23T18:01:29+09:00",
-  "files": 61,
+  "cutoff": "2026-12-24T03:00:04+09:00",
+  "files": 63,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 58.4463,
+      "score": 60.3164,
       "count": 6,
       "active": 4,
       "closed": 1,
@@ -17,7 +17,7 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 45.5021,
+      "score": 46.2501,
       "count": 2,
       "active": 2,
       "closed": 0,
@@ -26,16 +26,16 @@
     },
     {
       "name": "Elastic",
-      "score": 33.2101,
+      "score": 33.7082,
       "count": 8,
-      "active": 2,
+      "active": 1,
       "closed": 1,
       "uncertain": 0,
-      "retired": 5
+      "retired": 6
     },
     {
       "name": "Kingsoft",
-      "score": 23.7536,
+      "score": 24.1276,
       "count": 2,
       "active": 1,
       "closed": 1,
@@ -44,7 +44,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 22.751,
+      "score": 23.125,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 22.751,
+      "score": 23.125,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 22.751,
+      "score": 23.125,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -150,13 +150,6 @@
       "engine": "Elastic",
       "result": "malicious (moderate confidence)",
       "since": "2026-12-20T00:25:51+09:00",
-      "uncertain": false
-    },
-    {
-      "file_id": "F-75f33277",
-      "engine": "Elastic",
-      "result": "Windows.Rootkit.WinDivert",
-      "since": "2026-12-23T11:43:30+09:00",
       "uncertain": false
     }
   ]

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "cutoff": "2026-12-17T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-16T06:00:53+09:00",
+      "type": "detected",
+      "file_id": "F-5393a814",
+      "engine": "Malwarebytes",
+      "result": "HanaCash.Adware.Advertising.DDS"
+    },
+    {
+      "time": "2026-12-16T09:00:04+09:00",
+      "type": "uncertain",
+      "file_id": "F-b01b5f51",
+      "engine": "TrellixENS",
+      "result": "GenericRXWU-GS!E2A4CEFDEC99"
+    },
+    {
+      "time": "2026-12-16T12:23:22+09:00",
+      "type": "released",
+      "file_id": "F-5393a814",
+      "engine": "Malwarebytes",
+      "result": "HanaCash.Adware.Advertising.DDS"
+    }
+  ],
+  "ongoing": 11
+}
