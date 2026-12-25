@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-25T21:12:00+09:00",
+  "generated": "2026-12-26T06:56:49+09:00",
   "since": "2026-10-04T19:42:02+09:00",
-  "cutoff": "2026-12-25T12:02:07+09:00",
+  "cutoff": "2026-12-26T00:12:48+09:00",
   "scanned_through": "2026-12-17T00:20:04+09:00",
   "files": 65,
   "periods": [
@@ -194,7 +194,7 @@
       "first": false,
       "detected": "2026-12-11T12:11:27+09:00",
       "detected_total": 67,
-      "last": "2026-12-24T09:00:38+09:00",
+      "last": "2026-12-25T03:00:54+09:00",
       "released": null,
       "released_total": null,
       "confirmed": null,
@@ -1317,6 +1317,19 @@
       "released_total": null,
       "confirmed": null,
       "retired": "2026-12-24T17:48:12+09:00"
+    },
+    {
+      "file_id": "F-ff432757",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert",
+      "first": true,
+      "detected": "2026-12-26T00:01:31+09:00",
+      "detected_total": 68,
+      "last": "2026-12-26T00:01:31+09:00",
+      "released": null,
+      "released_total": null,
+      "confirmed": null,
+      "retired": null
     },
     {
       "file_id": "F-f1b08ead",

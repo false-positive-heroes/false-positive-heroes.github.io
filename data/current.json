@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-25T12:02:07+09:00",
+  "cutoff": "2026-12-26T00:12:48+09:00",
   "files": 65,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 67.1985,
+      "score": 69.7356,
       "count": 6,
       "active": 4,
       "closed": 1,
@@ -17,7 +17,7 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 49.0029,
+      "score": 50.0178,
       "count": 2,
       "active": 2,
       "closed": 0,
@@ -26,16 +26,16 @@
     },
     {
       "name": "Elastic",
-      "score": 35.378,
-      "count": 9,
-      "active": 1,
+      "score": 35.8933,
+      "count": 10,
+      "active": 2,
       "closed": 1,
       "uncertain": 0,
       "retired": 7
     },
     {
       "name": "Kingsoft",
-      "score": 25.504,
+      "score": 26.0115,
       "count": 2,
       "active": 0,
       "closed": 1,
@@ -44,7 +44,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 24.5015,
+      "score": 25.0089,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 24.5015,
+      "score": 25.0089,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 24.5015,
+      "score": 25.0089,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -71,7 +71,7 @@
     },
     {
       "name": "Malwarebytes",
-      "score": 5.8774,
+      "score": 6.3848,
       "count": 7,
       "active": 1,
       "closed": 6,
@@ -80,7 +80,7 @@
     },
     {
       "name": "Microsoft",
-      "score": 0.9711,
+      "score": 1.4786,
       "count": 4,
       "active": 1,
       "closed": 3,
@@ -157,6 +157,13 @@
       "engine": "Microsoft",
       "result": "Trojan:Script/Wacatac.B!ml",
       "since": "2026-12-25T12:00:57+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-ff432757",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert",
+      "since": "2026-12-26T00:01:31+09:00",
       "uncertain": false
     }
   ]
