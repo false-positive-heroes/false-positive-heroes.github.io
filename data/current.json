@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-25T00:01:00+09:00",
+  "cutoff": "2026-12-25T12:02:07+09:00",
   "files": 65,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 64.6946,
+      "score": 67.1985,
       "count": 6,
       "active": 4,
       "closed": 1,
@@ -17,7 +17,7 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 48.0014,
+      "score": 49.0029,
       "count": 2,
       "active": 2,
       "closed": 0,
@@ -26,16 +26,16 @@
     },
     {
       "name": "Elastic",
-      "score": 35.1362,
+      "score": 35.378,
       "count": 9,
-      "active": 2,
+      "active": 1,
       "closed": 1,
       "uncertain": 0,
-      "retired": 6
+      "retired": 7
     },
     {
       "name": "Kingsoft",
-      "score": 25.0033,
+      "score": 25.504,
       "count": 2,
       "active": 0,
       "closed": 1,
@@ -44,7 +44,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 24.0007,
+      "score": 24.5015,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 24.0007,
+      "score": 24.5015,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 24.0007,
+      "score": 24.5015,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -71,18 +71,18 @@
     },
     {
       "name": "Malwarebytes",
-      "score": 4.7512,
-      "count": 6,
-      "active": 0,
+      "score": 5.8774,
+      "count": 7,
+      "active": 1,
       "closed": 6,
       "uncertain": 0,
       "retired": 0
     },
     {
       "name": "Microsoft",
-      "score": 0.9703,
-      "count": 3,
-      "active": 0,
+      "score": 0.9711,
+      "count": 4,
+      "active": 1,
       "closed": 3,
       "uncertain": 0,
       "retired": 0
@@ -146,10 +146,17 @@
       "uncertain": false
     },
     {
-      "file_id": "F-3cdfe8f4",
-      "engine": "Elastic",
-      "result": "Windows.Rootkit.WinDivert",
-      "since": "2026-12-24T10:45:38+09:00",
+      "file_id": "F-9511d5f2",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%",
+      "since": "2026-12-24T09:00:21+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-4aae903a",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml",
+      "since": "2026-12-25T12:00:57+09:00",
       "uncertain": false
     }
   ]
