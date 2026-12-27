@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-27T15:01:28+09:00",
-  "files": 65,
+  "cutoff": "2026-12-28T00:16:53+09:00",
+  "files": 66,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 77.8212,
+      "score": 79.7498,
       "count": 6,
       "active": 4,
       "closed": 1,
@@ -17,7 +17,7 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 53.252,
+      "score": 54.0234,
       "count": 2,
       "active": 2,
       "closed": 0,
@@ -26,7 +26,7 @@
     },
     {
       "name": "Elastic",
-      "score": 39.1276,
+      "score": 39.899,
       "count": 10,
       "active": 2,
       "closed": 1,
@@ -35,16 +35,16 @@
     },
     {
       "name": "Kingsoft",
-      "score": 29.7389,
+      "score": 30.5103,
       "count": 3,
-      "active": 0,
+      "active": 1,
       "closed": 1,
-      "uncertain": 2,
+      "uncertain": 1,
       "retired": 0
     },
     {
       "name": "MaxSecure",
-      "score": 26.626,
+      "score": 27.0117,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 26.626,
+      "score": 27.0117,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 26.626,
+      "score": 27.0117,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -71,16 +71,16 @@
     },
     {
       "name": "Malwarebytes",
-      "score": 4.8933,
-      "count": 7,
-      "active": 0,
+      "score": 6.389,
+      "count": 8,
+      "active": 1,
       "closed": 7,
       "uncertain": 0,
       "retired": 0
     },
     {
       "name": "Microsoft",
-      "score": 3.0957,
+      "score": 3.4814,
       "count": 4,
       "active": 0,
       "closed": 3,
@@ -108,6 +108,13 @@
       "engine": "SentinelOne",
       "result": "Static AI - Suspicious Archive",
       "since": "2026-10-30T12:02:36+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-5393a814",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.999",
+      "since": "2026-11-09T03:00:53+09:00",
       "uncertain": false
     },
     {
@@ -157,6 +164,13 @@
       "engine": "Elastic",
       "result": "Windows.Rootkit.WinDivert",
       "since": "2026-12-26T00:01:31+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-9511d5f2",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%",
+      "since": "2026-12-26T12:23:07+09:00",
       "uncertain": false
     }
   ]
