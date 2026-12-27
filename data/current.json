@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-27T00:02:49+09:00",
+  "cutoff": "2026-12-27T03:53:43+09:00",
   "files": 65,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 74.7009,
+      "score": 75.5027,
       "count": 6,
       "active": 4,
       "closed": 1,
@@ -17,16 +17,16 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 52.0039,
+      "score": 52.3246,
       "count": 2,
-      "active": 2,
+      "active": 1,
       "closed": 0,
-      "uncertain": 0,
+      "uncertain": 1,
       "retired": 0
     },
     {
       "name": "Elastic",
-      "score": 37.8794,
+      "score": 38.2001,
       "count": 10,
       "active": 2,
       "closed": 1,
@@ -35,16 +35,16 @@
     },
     {
       "name": "Kingsoft",
-      "score": 27.0045,
-      "count": 2,
-      "active": 1,
+      "score": 28.8115,
+      "count": 3,
+      "active": 2,
       "closed": 1,
       "uncertain": 0,
       "retired": 0
     },
     {
       "name": "MaxSecure",
-      "score": 26.002,
+      "score": 26.1623,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 26.002,
+      "score": 26.1623,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 26.002,
+      "score": 26.1623,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -80,11 +80,11 @@
     },
     {
       "name": "Microsoft",
-      "score": 2.4716,
+      "score": 2.632,
       "count": 4,
-      "active": 1,
+      "active": 0,
       "closed": 3,
-      "uncertain": 0,
+      "uncertain": 1,
       "retired": 0
     }
   ],
@@ -94,13 +94,6 @@
       "engine": "TrellixENS",
       "result": "GenericRXWU-GS!E2A4CEFDEC99",
       "since": "2026-10-30T12:00:21+09:00",
-      "uncertain": false
-    },
-    {
-      "file_id": "F-5393a814",
-      "engine": "DeepInstinct",
-      "result": "MALICIOUS",
-      "since": "2026-10-30T12:02:36+09:00",
       "uncertain": false
     },
     {
@@ -160,10 +153,10 @@
       "uncertain": false
     },
     {
-      "file_id": "F-4aae903a",
-      "engine": "Microsoft",
-      "result": "Trojan:Script/Wacatac.B!ml",
-      "since": "2026-12-25T12:00:57+09:00",
+      "file_id": "F-9ba48774",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.778",
+      "since": "2026-12-25T12:22:34+09:00",
       "uncertain": false
     },
     {
