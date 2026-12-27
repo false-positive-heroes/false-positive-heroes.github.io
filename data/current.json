@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-27T03:53:43+09:00",
+  "cutoff": "2026-12-27T15:01:28+09:00",
   "files": 65,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 75.5027,
+      "score": 77.8212,
       "count": 6,
       "active": 4,
       "closed": 1,
@@ -17,16 +17,16 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 52.3246,
+      "score": 53.252,
       "count": 2,
-      "active": 1,
+      "active": 2,
       "closed": 0,
-      "uncertain": 1,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "Elastic",
-      "score": 38.2001,
+      "score": 39.1276,
       "count": 10,
       "active": 2,
       "closed": 1,
@@ -35,16 +35,16 @@
     },
     {
       "name": "Kingsoft",
-      "score": 28.8115,
+      "score": 29.7389,
       "count": 3,
-      "active": 2,
+      "active": 0,
       "closed": 1,
-      "uncertain": 0,
+      "uncertain": 2,
       "retired": 0
     },
     {
       "name": "MaxSecure",
-      "score": 26.1623,
+      "score": 26.626,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 26.1623,
+      "score": 26.626,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 26.1623,
+      "score": 26.626,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -80,7 +80,7 @@
     },
     {
       "name": "Microsoft",
-      "score": 2.632,
+      "score": 3.0957,
       "count": 4,
       "active": 0,
       "closed": 3,
@@ -98,16 +98,16 @@
     },
     {
       "file_id": "F-5393a814",
-      "engine": "SentinelOne",
-      "result": "Static AI - Suspicious Archive",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS",
       "since": "2026-10-30T12:02:36+09:00",
       "uncertain": false
     },
     {
       "file_id": "F-5393a814",
-      "engine": "Kingsoft",
-      "result": "malware.kb.a.999",
-      "since": "2026-11-09T03:00:53+09:00",
+      "engine": "SentinelOne",
+      "result": "Static AI - Suspicious Archive",
+      "since": "2026-10-30T12:02:36+09:00",
       "uncertain": false
     },
     {
@@ -150,13 +150,6 @@
       "engine": "Elastic",
       "result": "malicious (moderate confidence)",
       "since": "2026-12-20T00:25:51+09:00",
-      "uncertain": false
-    },
-    {
-      "file_id": "F-9ba48774",
-      "engine": "Kingsoft",
-      "result": "malware.kb.a.778",
-      "since": "2026-12-25T12:22:34+09:00",
       "uncertain": false
     },
     {
