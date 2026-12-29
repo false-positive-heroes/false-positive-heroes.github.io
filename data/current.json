@@ -2,22 +2,22 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-29T00:16:23+09:00",
+  "cutoff": "2026-12-29T21:00:56+09:00",
   "files": 66,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 84.748,
+      "score": 87.2096,
       "count": 6,
       "active": 4,
-      "closed": 1,
-      "uncertain": 1,
+      "closed": 2,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "DeepInstinct",
-      "score": 56.0228,
+      "score": 57.7513,
       "count": 2,
       "active": 2,
       "closed": 0,
@@ -26,7 +26,7 @@
     },
     {
       "name": "Elastic",
-      "score": 41.8983,
+      "score": 43.6268,
       "count": 10,
       "active": 2,
       "closed": 1,
@@ -35,16 +35,16 @@
     },
     {
       "name": "Kingsoft",
-      "score": 31.5158,
-      "count": 3,
-      "active": 1,
+      "score": 33.8726,
+      "count": 4,
+      "active": 2,
       "closed": 2,
       "uncertain": 0,
       "retired": 0
     },
     {
       "name": "MaxSecure",
-      "score": 28.0114,
+      "score": 28.8756,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 28.0114,
+      "score": 28.8756,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,11 +62,11 @@
     },
     {
       "name": "TrellixENS",
-      "score": 28.0114,
+      "score": 28.8756,
       "count": 1,
-      "active": 0,
+      "active": 1,
       "closed": 0,
-      "uncertain": 1,
+      "uncertain": 0,
       "retired": 0
     },
     {
@@ -80,7 +80,7 @@
     },
     {
       "name": "Microsoft",
-      "score": 4.481,
+      "score": 5.3453,
       "count": 4,
       "active": 0,
       "closed": 3,
@@ -89,6 +89,13 @@
     }
   ],
   "ongoing": [
+    {
+      "file_id": "F-b01b5f51",
+      "engine": "TrellixENS",
+      "result": "GenericRXWU-GS!E2A4CEFDEC99",
+      "since": "2026-10-30T12:00:21+09:00",
+      "uncertain": false
+    },
     {
       "file_id": "F-5393a814",
       "engine": "DeepInstinct",
@@ -157,6 +164,13 @@
       "engine": "Elastic",
       "result": "Windows.Rootkit.WinDivert",
       "since": "2026-12-26T00:01:31+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-5393a814",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.999",
+      "since": "2026-12-28T09:11:43+09:00",
       "uncertain": false
     }
   ]
