@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-20",
+  "cutoff": "2026-12-21T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-20T00:25:51+09:00",
+      "type": "detected",
+      "file_id": "F-bc89365f",
+      "engine": "Elastic",
+      "result": "malicious (moderate confidence)"
+    },
+    {
+      "time": "2026-12-20T12:23:05+09:00",
+      "type": "released",
+      "file_id": "F-9511d5f2",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%"
+    }
+  ],
+  "ongoing": 13
+}

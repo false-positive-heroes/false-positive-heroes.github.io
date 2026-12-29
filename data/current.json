@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-28T12:01:31+09:00",
+  "cutoff": "2026-12-29T00:16:23+09:00",
   "files": 66,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 82.1964,
+      "score": 84.748,
       "count": 6,
       "active": 4,
       "closed": 1,
@@ -17,7 +17,7 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 55.0021,
+      "score": 56.0228,
       "count": 2,
       "active": 2,
       "closed": 0,
@@ -26,7 +26,7 @@
     },
     {
       "name": "Elastic",
-      "score": 40.8776,
+      "score": 41.8983,
       "count": 10,
       "active": 2,
       "closed": 1,
@@ -35,7 +35,7 @@
     },
     {
       "name": "Kingsoft",
-      "score": 31.0055,
+      "score": 31.5158,
       "count": 3,
       "active": 1,
       "closed": 2,
@@ -44,7 +44,7 @@
     },
     {
       "name": "MaxSecure",
-      "score": 27.5011,
+      "score": 28.0114,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 27.5011,
+      "score": 28.0114,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,25 +62,25 @@
     },
     {
       "name": "TrellixENS",
-      "score": 27.5011,
+      "score": 28.0114,
       "count": 1,
-      "active": 1,
-      "closed": 0,
-      "uncertain": 0,
-      "retired": 0
-    },
-    {
-      "name": "Malwarebytes",
-      "score": 6.8783,
-      "count": 8,
       "active": 0,
-      "closed": 7,
+      "closed": 0,
       "uncertain": 1,
       "retired": 0
     },
     {
+      "name": "Malwarebytes",
+      "score": 5.8958,
+      "count": 8,
+      "active": 0,
+      "closed": 8,
+      "uncertain": 0,
+      "retired": 0
+    },
+    {
       "name": "Microsoft",
-      "score": 3.9707,
+      "score": 4.481,
       "count": 4,
       "active": 0,
       "closed": 3,
@@ -89,13 +89,6 @@
     }
   ],
   "ongoing": [
-    {
-      "file_id": "F-b01b5f51",
-      "engine": "TrellixENS",
-      "result": "GenericRXWU-GS!E2A4CEFDEC99",
-      "since": "2026-10-30T12:00:21+09:00",
-      "uncertain": false
-    },
     {
       "file_id": "F-5393a814",
       "engine": "DeepInstinct",
