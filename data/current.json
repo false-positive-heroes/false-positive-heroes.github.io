@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-30T06:01:29+09:00",
+  "cutoff": "2026-12-30T12:10:21+09:00",
   "files": 66,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 88.7111,
+      "score": 89.7357,
       "count": 6,
       "active": 4,
       "closed": 2,
@@ -17,7 +17,7 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 58.5021,
+      "score": 59.0144,
       "count": 2,
       "active": 2,
       "closed": 0,
@@ -26,7 +26,7 @@
     },
     {
       "name": "Elastic",
-      "score": 44.3776,
+      "score": 44.8899,
       "count": 10,
       "active": 2,
       "closed": 1,
@@ -35,16 +35,16 @@
     },
     {
       "name": "Kingsoft",
-      "score": 34.4986,
-      "count": 4,
-      "active": 0,
+      "score": 35.0109,
+      "count": 5,
+      "active": 1,
       "closed": 3,
       "uncertain": 1,
       "retired": 0
     },
     {
       "name": "SentinelOne",
-      "score": 29.251,
+      "score": 29.5072,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 29.251,
+      "score": 29.5072,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -80,7 +80,7 @@
     },
     {
       "name": "Microsoft",
-      "score": 5.7207,
+      "score": 5.9769,
       "count": 4,
       "active": 0,
       "closed": 3,

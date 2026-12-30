@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "cutoff": "2026-12-23T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-22T00:04:13+09:00",
+      "type": "detected",
+      "file_id": "F-c8f2860d",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert"
+    },
+    {
+      "time": "2026-12-22T09:00:04+09:00",
+      "type": "retired",
+      "file_id": "F-c8f2860d",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert"
+    }
+  ],
+  "ongoing": 12
+}
