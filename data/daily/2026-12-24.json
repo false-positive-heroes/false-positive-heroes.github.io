@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-24",
+  "cutoff": "2026-12-25T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-24T09:00:21+09:00",
+      "type": "detected",
+      "file_id": "F-9511d5f2",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%"
+    },
+    {
+      "time": "2026-12-24T10:45:38+09:00",
+      "type": "detected",
+      "file_id": "F-3cdfe8f4",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert"
+    },
+    {
+      "time": "2026-12-24T12:25:02+09:00",
+      "type": "released",
+      "file_id": "F-9511d5f2",
+      "engine": "Malwarebytes",
+      "result": "MachineLearning/Anomalous.93%"
+    },
+    {
+      "time": "2026-12-24T17:48:12+09:00",
+      "type": "retired",
+      "file_id": "F-3cdfe8f4",
+      "engine": "Elastic",
+      "result": "Windows.Rootkit.WinDivert"
+    }
+  ],
+  "ongoing": 12
+}
