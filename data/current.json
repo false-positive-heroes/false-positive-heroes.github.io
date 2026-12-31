@@ -1,23 +1,23 @@
 {
-  "month": "2026-12",
+  "month": "2027-01",
   "status": "provisional",
-  "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-31T21:01:11+09:00",
+  "since": "2027-01-01T00:00:00+09:00",
+  "cutoff": "2027-01-01T06:01:12+09:00",
   "files": 67,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 95.2103,
-      "count": 6,
+      "score": 1.0033,
+      "count": 4,
       "active": 4,
-      "closed": 2,
+      "closed": 0,
       "uncertain": 0,
       "retired": 0
     },
     {
       "name": "DeepInstinct",
-      "score": 61.7516,
+      "score": 0.5017,
       "count": 2,
       "active": 2,
       "closed": 0,
@@ -26,25 +26,34 @@
     },
     {
       "name": "Elastic",
-      "score": 47.6272,
-      "count": 10,
+      "score": 0.5017,
+      "count": 2,
       "active": 1,
-      "closed": 1,
+      "closed": 0,
       "uncertain": 1,
-      "retired": 7
+      "retired": 0
     },
     {
       "name": "Kingsoft",
-      "score": 37.7482,
-      "count": 5,
+      "score": 0.4858,
+      "count": 2,
+      "active": 1,
+      "closed": 0,
+      "uncertain": 1,
+      "retired": 0
+    },
+    {
+      "name": "Microsoft",
+      "score": 0.2508,
+      "count": 1,
       "active": 0,
-      "closed": 4,
+      "closed": 0,
       "uncertain": 1,
       "retired": 0
     },
     {
       "name": "SentinelOne",
-      "score": 30.8758,
+      "score": 0.2508,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -53,38 +62,11 @@
     },
     {
       "name": "TrellixENS",
-      "score": 30.8758,
+      "score": 0.2508,
       "count": 1,
       "active": 0,
       "closed": 0,
       "uncertain": 1,
-      "retired": 0
-    },
-    {
-      "name": "MaxSecure",
-      "score": 27.5166,
-      "count": 1,
-      "active": 0,
-      "closed": 1,
-      "uncertain": 0,
-      "retired": 0
-    },
-    {
-      "name": "Microsoft",
-      "score": 7.3455,
-      "count": 4,
-      "active": 0,
-      "closed": 3,
-      "uncertain": 1,
-      "retired": 0
-    },
-    {
-      "name": "Malwarebytes",
-      "score": 6.2704,
-      "count": 9,
-      "active": 0,
-      "closed": 9,
-      "uncertain": 0,
       "retired": 0
     }
   ],
@@ -143,6 +125,13 @@
       "engine": "Elastic",
       "result": "malicious (moderate confidence)",
       "since": "2026-12-20T00:25:51+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-5393a814",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.999",
+      "since": "2027-01-01T00:22:49+09:00",
       "uncertain": false
     }
   ]
