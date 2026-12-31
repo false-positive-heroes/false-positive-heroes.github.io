@@ -2,13 +2,13 @@
   "month": "2026-12",
   "status": "provisional",
   "since": "2026-12-01T00:00:00+09:00",
-  "cutoff": "2026-12-31T12:23:22+09:00",
+  "cutoff": "2026-12-31T21:01:11+09:00",
   "files": 67,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 93.7719,
+      "score": 95.2103,
       "count": 6,
       "active": 4,
       "closed": 2,
@@ -17,34 +17,34 @@
     },
     {
       "name": "DeepInstinct",
-      "score": 61.0325,
+      "score": 61.7516,
       "count": 2,
-      "active": 1,
+      "active": 2,
       "closed": 0,
-      "uncertain": 1,
+      "uncertain": 0,
       "retired": 0
     },
     {
       "name": "Elastic",
-      "score": 46.908,
+      "score": 47.6272,
       "count": 10,
-      "active": 2,
+      "active": 1,
       "closed": 1,
-      "uncertain": 0,
+      "uncertain": 1,
       "retired": 7
     },
     {
       "name": "Kingsoft",
-      "score": 37.029,
+      "score": 37.7482,
       "count": 5,
-      "active": 1,
-      "closed": 3,
+      "active": 0,
+      "closed": 4,
       "uncertain": 1,
       "retired": 0
     },
     {
       "name": "SentinelOne",
-      "score": 30.5162,
+      "score": 30.8758,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 30.5162,
+      "score": 30.8758,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -71,7 +71,7 @@
     },
     {
       "name": "Microsoft",
-      "score": 6.9859,
+      "score": 7.3455,
       "count": 4,
       "active": 0,
       "closed": 3,
@@ -101,6 +101,13 @@
       "engine": "SentinelOne",
       "result": "Static AI - Suspicious Archive",
       "since": "2026-10-30T12:02:36+09:00",
+      "uncertain": false
+    },
+    {
+      "file_id": "F-bc89365f",
+      "engine": "DeepInstinct",
+      "result": "MALICIOUS",
+      "since": "2026-11-21T00:17:47+09:00",
       "uncertain": false
     },
     {
@@ -136,20 +143,6 @@
       "engine": "Elastic",
       "result": "malicious (moderate confidence)",
       "since": "2026-12-20T00:25:51+09:00",
-      "uncertain": false
-    },
-    {
-      "file_id": "F-ff432757",
-      "engine": "Elastic",
-      "result": "Windows.Rootkit.WinDivert",
-      "since": "2026-12-26T00:01:31+09:00",
-      "uncertain": false
-    },
-    {
-      "file_id": "F-5393a814",
-      "engine": "Kingsoft",
-      "result": "malware.kb.a.999",
-      "since": "2026-12-30T06:01:29+09:00",
       "uncertain": false
     }
   ]
