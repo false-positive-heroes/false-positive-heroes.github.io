@@ -2,13 +2,13 @@
   "month": "2027-01",
   "status": "provisional",
   "since": "2027-01-01T00:00:00+09:00",
-  "cutoff": "2027-01-01T06:01:12+09:00",
+  "cutoff": "2027-01-01T09:01:23+09:00",
   "files": 67,
   "methodVersion": 2,
   "engines": [
     {
       "name": "Tamiza",
-      "score": 1.0033,
+      "score": 1.5038,
       "count": 4,
       "active": 4,
       "closed": 0,
@@ -16,17 +16,8 @@
       "retired": 0
     },
     {
-      "name": "DeepInstinct",
-      "score": 0.5017,
-      "count": 2,
-      "active": 2,
-      "closed": 0,
-      "uncertain": 0,
-      "retired": 0
-    },
-    {
       "name": "Elastic",
-      "score": 0.5017,
+      "score": 0.7519,
       "count": 2,
       "active": 1,
       "closed": 0,
@@ -34,8 +25,17 @@
       "retired": 0
     },
     {
+      "name": "DeepInstinct",
+      "score": 0.751,
+      "count": 2,
+      "active": 1,
+      "closed": 1,
+      "uncertain": 0,
+      "retired": 0
+    },
+    {
       "name": "Kingsoft",
-      "score": 0.4858,
+      "score": 0.7361,
       "count": 2,
       "active": 1,
       "closed": 0,
@@ -44,7 +44,7 @@
     },
     {
       "name": "Microsoft",
-      "score": 0.2508,
+      "score": 0.376,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -53,7 +53,7 @@
     },
     {
       "name": "SentinelOne",
-      "score": 0.2508,
+      "score": 0.376,
       "count": 1,
       "active": 1,
       "closed": 0,
@@ -62,7 +62,7 @@
     },
     {
       "name": "TrellixENS",
-      "score": 0.2508,
+      "score": 0.376,
       "count": 1,
       "active": 0,
       "closed": 0,
@@ -83,13 +83,6 @@
       "engine": "SentinelOne",
       "result": "Static AI - Suspicious Archive",
       "since": "2026-10-30T12:02:36+09:00",
-      "uncertain": false
-    },
-    {
-      "file_id": "F-bc89365f",
-      "engine": "DeepInstinct",
-      "result": "MALICIOUS",
-      "since": "2026-11-21T00:17:47+09:00",
       "uncertain": false
     },
     {
