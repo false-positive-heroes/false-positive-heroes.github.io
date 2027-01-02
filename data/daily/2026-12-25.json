@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-25",
+  "cutoff": "2026-12-26T00:00:00+09:00",
+  "complete": true,
+  "events": [
+    {
+      "time": "2026-12-25T12:00:57+09:00",
+      "type": "detected",
+      "file_id": "F-4aae903a",
+      "engine": "Microsoft",
+      "result": "Trojan:Script/Wacatac.B!ml"
+    },
+    {
+      "time": "2026-12-25T12:22:34+09:00",
+      "type": "detected",
+      "file_id": "F-9ba48774",
+      "engine": "Kingsoft",
+      "result": "malware.kb.a.778"
+    }
+  ],
+  "ongoing": 14
+}
